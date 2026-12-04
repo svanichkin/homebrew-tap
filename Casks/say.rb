@@ -10,12 +10,12 @@ cask "say" do
   desc "Peer-to-peer video calls over Yggdrasil, in a window or a terminal"
   homepage "https://github.com/svanichkin/say"
 
-  depends_on macos: ">= :tahoe"
-
   livecheck do
     url :url
     strategy :github_latest
   end
+
+  depends_on macos: :tahoe
 
   app "Say.app"
   # The same binary in the terminal; Homebrew's bin comes before /usr/bin,

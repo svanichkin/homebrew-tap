@@ -1,9 +1,9 @@
 cask "say" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.0.7"
-  sha256 arm:   "fd9b430e3d182de022ee723ccf315a6269d629d6e9d84a900cac40ba215debef",
-         intel: "85e37a2bb46469a75bd0b0b917943b2d0003befd90986990b1b004e6a1034553"
+  version "3.0.0"
+  sha256 arm:   "42b1cc64d8f26fcc5677c6bcd1c27d1b35b11e10641c4794b6f16410eaa009fd",
+         intel: "36909b5f5834121223154e0f71547e6f313e80c31a7feaef8b29c2a8ca6efebb"
 
   url "https://github.com/svanichkin/say/releases/download/v#{version}/say-macos-#{arch}.zip"
   name "Say"

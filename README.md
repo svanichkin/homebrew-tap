@@ -1,9 +1,10 @@
 # Homebrew tap
 
 ```sh
-brew install --cask svanichkin/tap/say
+brew install svanichkin/tap/say
 ```
 
-Installs Say.app into /Applications and `say` into Homebrew's bin (the same
-program, in the terminal). The cask follows Say's releases by itself
-(`.github/workflows/update.yml`).
+Installs `say`, Say's terminal utility, into Homebrew's bin (it comes
+before the system's text-to-speech `/usr/bin/say`). The window, Say.app,
+is not here: it is on Say's releases page. The formula follows Say's
+releases by itself (`.github/workflows/update.yml`, `scripts/formula.sh`).

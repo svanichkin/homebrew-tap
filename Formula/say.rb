@@ -2,16 +2,10 @@
 class Say < Formula
   desc "Peer-to-peer video calls over Yggdrasil, in the terminal"
   homepage "https://github.com/svanichkin/say"
-  version "3.0.5"
+  version "3.0.7"
   license "MIT"
-  on_arm do
-    url "https://github.com/svanichkin/say/releases/download/v3.0.5/say-terminal-macos-arm64.tar.gz"
-    sha256 "f1fe92ffc5a97110aacdca64e2619daf7818b7b3627d4418c67e4f2c937cd747"
-  end
-  on_intel do
-    url "https://github.com/svanichkin/say/releases/download/v3.0.5/say-terminal-macos-amd64.tar.gz"
-    sha256 "3e9875eafded0843fd4ccd01676c0413b2e0f1c74b7129bcbd88663a18b8b328"
-  end
+  url "https://github.com/svanichkin/say/releases/download/v3.0.7/say-terminal-macos.tar.gz"
+  sha256 "2e40439ffc287701ab5719b5d89ca404972d561e862c2b9a2515df76374cd155"
 
   livecheck do
     url "https://github.com/svanichkin/say"
